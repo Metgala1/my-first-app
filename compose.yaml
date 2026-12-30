@@ -1,0 +1,28 @@
+services:
+  database:
+    image: postgres:18
+    container_name: compose-postgres
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+volumes:
+  postgres-data:
+
+
+
+# Useful Compose commands
+# Command	Purpose
+# docker compose up	Build/create and start services
+# docker compose up -d	Start in background
+# docker compose down	Stop and remove Compose resources
+# docker compose ps	List project containers
+# docker compose logs	Display service logs
+# docker compose build	Build service images
+# docker compose restart	Restart services
+# docker compose stop	Stop services without removing them
