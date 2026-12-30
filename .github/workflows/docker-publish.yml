@@ -28,4 +28,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: YOUR_USERNAME/my-first-app:latest
+          tags: metgala/my-first-app:latest
